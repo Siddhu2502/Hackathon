@@ -1,0 +1,9 @@
+# Ignore build artifacts and user-specific files
+target/
+.idea/
+*.iml
+.DS_Store
+
+image.png
+report.qmd
+validatordome.db

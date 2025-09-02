@@ -1,0 +1,15 @@
+[submodule "aadharDome"]
+	path = aadharDome
+	url = https://github.com/Siddhu2502/aadharDome.git
+[submodule "clientDome"]
+	path = clientDome
+	url = https://github.com/Siddhu2502/clientDome.git
+[submodule "marksheetDome"]
+	path = marksheetDome
+	url = https://github.com/Siddhu2502/marksheetDome.git
+[submodule "panDome"]
+	path = panDome
+	url = https://github.com/Siddhu2502/panDome.git
+[submodule "validatorDome"]
+	path = validatorDome
+	url = https://github.com/Siddhu2502/validatorDome.git
